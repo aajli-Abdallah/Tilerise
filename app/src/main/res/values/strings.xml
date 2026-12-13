@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Tilerise</string>
+    <string name="welcome_title">Welcome to Tilerise</string>
+    <string name="welcome_tagline">Slide. Merge. Rise.</string>
+    <string name="welcome_hint">Swipe to slide the tiles. Equal tiles merge into one. Reach 2048, then keep going.</string>
+    <string name="welcome_play">Let\'s play</string>
+    <string name="score">Score</string>
+    <string name="best">Best</string>
+    <string name="btn_undo">↩ Undo</string>
+    <string name="win_continue">Keep going</string>
+    <string name="cancel">Cancel</string>
+    <string name="back">← Back</string>
+    <string name="settings_title">Settings</string>
+    <string name="theme_title">Theme</string>
+    <string name="theme_system">Follow system</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="dynamic_color">Use phone colors (Android 12+)</string>
+    <string name="haptics">Vibrate on move</string>
+    <string name="about_title">About</string>
+    <string name="version_fmt">Version %1$s</string>
+    <string name="copyright" translatable="false">© 2026 AAJLI Abdallah. All rights reserved.</string>
+    <string name="link_email" translatable="false">ingenieur.aajli@gmail.com</string>
+    <string name="link_github" translatable="false">github.com/aajli-Abdallah</string>
+    <string name="link_website" translatable="false">aajli.com</string>
+    <string name="win_title_fmt">You reached %1$d!</string>
+    <string name="new_game_title">New game</string>
+    <string name="new_game_warn">Your current game will be lost.</string>
+    <string name="start">Start</string>
+    <string name="board_size">Board size</string>
+    <string name="size_fmt" translatable="false">%1$d×%1$d</string>
+    <string name="board_label_fmt" translatable="false">%1$d×%1$d · %2$s</string>
+    <string name="mode_label">Mode</string>
+    <string name="mode_classic">Classic</string>
+    <string name="mode_zen">Zen</string>
+    <string name="mode_zen_hint">Zen: unlimited undo, no win prompt. Scores are kept separately.</string>
+    <string name="zen_full_title">Board is full</string>
+    <string name="zen_full_action">↩ Undo</string>
+    <string name="btn_new">+ New</string>
+    <string name="btn_end">■ End</string>
+    <string name="btn_settings">⚙</string>
+    <string name="over_fmt">Game over\nScore: %1$d</string>
+    <string name="over_new">New game</string>
+    <string name="mode_daily">Daily</string>
+    <string name="mode_daily_hint">Daily: 4×4, same tiles for everyone today. Best score is kept per day.</string>
+    <string name="stats_open">📊 Stats &amp; history</string>
+    <string name="stats_title">Stats &amp; history</string>
+    <string name="stats_empty">No games yet. Make a move to start your history.</string>
+    <string name="stats_games">Games played: %1$d</string>
+    <string name="stats_best_score">Best score: %1$d</string>
+    <string name="stats_best_tile">Best tile: %1$d</string>
+    <string name="stats_avg">Average score: %1$d</string>
+    <string name="stats_moves">Total moves: %1$d</string>
+    <string name="stats_streak">Daily streak: %1$d (best %2$d)</string>
+    <string name="ach_title">Achievements (%1$d/%2$d)</string>
+    <string name="recent_title">Recent games</string>
+    <string name="run_fmt" translatable="false">%1$s · %2$d×%2$d %3$s · %4$d pts · tile %5$d</string>
+    <string name="ach_first">First game</string>
+    <string name="ach_ten">10 games played</string>
+    <string name="ach_fifty">50 games played</string>
+    <string name="ach_512">Reach the 512 tile</string>
+    <string name="ach_1024">Reach the 1024 tile</string>
+    <string name="ach_2048">Reach the 2048 tile</string>
+    <string name="ach_4096">Reach the 4096 tile</string>
+    <string name="ach_score10k">Score 10,000</string>
+    <string name="ach_score30k">Score 30,000</string>
+    <string name="ach_win3">Reach 256 on 3×3</string>
+    <string name="ach_big2048">Reach 2048 on 5×5</string>
+    <string name="ach_daily1">Play a daily challenge</string>
+    <string name="ach_daily3">Daily streak: 3 days</string>
+    <string name="ach_daily7">Daily streak: 7 days</string>
+    <string name="ach_zen200">Zen marathon: 200 moves</string>
+    <string name="mode_blitz">Blitz</string>
+    <string name="mode_blitz_hint">Blitz: 3 minutes, no undo. The clock starts at your first move.</string>
+    <string name="rules_label">Rules</string>
+    <string name="rule_pow2" translatable="false">×2</string>
+    <string name="rule_x3" translatable="false">×3</string>
+    <string name="rule_fib">Fibonacci</string>
+    <string name="rule_hint_x3">×3: two equal tiles merge into one tripled tile (3 + 3 = 9).</string>
+    <string name="rule_hint_fib">Fibonacci: neighbours of the sequence merge (1+1, 1+2, 2+3, 3+5…).</string>
+    <string name="obstacles_label">Obstacles (blocked cells)</string>
+    <string name="tag_x3" translatable="false">×3</string>
+    <string name="tag_fib">Fib</string>
+    <string name="tag_obst">Obstacles</string>
+    <string name="ach_blitz">Play a Blitz game</string>
+    <string name="ach_obst">Play with obstacles</string>
+    <string name="ach_x3">Play the ×3 variant</string>
+    <string name="ach_fib">Play the Fibonacci variant</string>
+    <string name="powerups_label">Power-ups (remove / swap tiles)</string>
+    <string name="tag_pw">Power-ups</string>
+    <string name="btn_remove_fmt">✂ Remove (%1$d)</string>
+    <string name="btn_swap_fmt">⇄ Swap (%1$d)</string>
+    <string name="pick_remove">Tap a tile to remove it.</string>
+    <string name="pick_swap1">Tap the first tile to swap.</string>
+    <string name="pick_swap2">Now tap the second tile.</string>
+    <string name="theme_amoled">AMOLED black</string>
+    <string name="large_text">Large tile numbers</string>
+    <string name="reduce_motion">Reduce motion</string>
+    <string name="skin_title">Tile style</string>
+    <string name="skin_auto">Phone colors</string>
+    <string name="skin_ember">Ember</string>
+    <string name="skin_ocean">Ocean</string>
+    <string name="skin_forest">Forest</string>
+    <string name="skin_cb">Color-blind safe</string>
+    <string name="btn_settings_desc">Settings</string>
+    <string name="a_empty">empty</string>
+    <string name="a_blocked">blocked</string>
+    <string name="a_row_fmt">Row %1$d: %2$s.</string>
+    <string name="a_board_fmt">Board %1$d by %1$d, score %2$d, highest tile %3$d. %4$s</string>
+    <string name="a_left">Move left</string>
+    <string name="a_right">Move right</string>
+    <string name="a_up">Move up</string>
+    <string name="a_down">Move down</string>
+    <string name="play_title">Play</string>
+</resources>
